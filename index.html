@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>余堂满 · 个人主页</title>
+  <meta name="description" content="余堂满的个人主页——中南财经政法大学计算机科学与技术本科生，方向 AI 应用开发。记录生活、相册与碎碎念。" />
+  <meta property="og:title" content="余堂满 · 个人主页" />
+  <meta property="og:description" content="AI 应用开发 · 全栈工程师，记录生活与碎碎念。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/code1.svg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐟</text></svg>" />
+  <!-- 开源免费图标库 Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <!-- 导航 -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <div class="nav__logo">余堂满<span>.</span></div>
+      <div class="nav__links">
+        <a href="index.html">首页</a>
+        <a href="album.html">相册</a>
+        <a href="guestbook.html">留言</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 首页 Hero -->
+  <header class="hero wrap">
+    <div class="hero__avatar reveal">余</div>
+    <h1 class="hero__name reveal">余堂满</h1>
+    <div class="hero__role reveal">AI 应用开发 · 全栈工程师</div>
+    <p class="hero__bio reveal">中南财经政法大学 计算机科学与技术 本科生，喜欢把 LLM / RAG / Agent 做成能跑起来的小产品。这里是我的私人小角落，记录生活与碎碎念。</p>
+    <div class="hero__tags reveal">
+      <span class="tag">AI 应用开发</span>
+      <span class="tag">全栈开发</span>
+      <span class="tag">网络与运维</span>
+      <span class="tag">开源折腾</span>
+    </div>
+    <div class="hero__social reveal">
+      <!-- 替换为你的真实链接 -->
+      <a class="social-btn" href="mailto:3434640232@qq.com"><i class="fa-solid fa-envelope"></i> 邮箱</a>
+      <a class="social-btn" href="https://github.com/xiaoyu428121"><i class="fa-brands fa-github"></i> GitHub</a>
+      <a class="social-btn" href="#"><i class="fa-brands fa-weixin"></i> 微信</a>
+      <a class="social-btn" href="#"><i class="fa-brands fa-weibo"></i> 微博</a>
+    </div>
+  </header>
+
+  <!-- 关于我 + 碎碎念 -->
+  <section class="section wrap">
+    <div class="grid-2">
+      <div class="card about reveal">
+        <h2 class="section__title">关于我</h2>
+        <p>我是 <strong>余堂满</strong>，目前就读于 <strong>中南财经政法大学</strong> 计算机科学与技术专业（本科，2023–2027）。</p>
+        <p style="margin-top:12px">平时主攻 <strong>AI 应用开发</strong>：用 Vue3 + SpringBoot 做全栈，自己搭 FastAPI 微服务把大模型接进真实业务；也爱折腾网络与运维，从局域网规划到服务部署都能上手。</p>
+        <p style="margin-top:12px">这个站点没有简历那么正式，就是给亲友同学看看我平时在忙什么、去了哪儿、拍了什么。</p>
+      </div>
+      <div class="reveal">
+        <h2 class="section__title">生活爱好 · 碎碎念</h2>
+        <p class="section__sub">下面的内容只是示例，记得换成你真实的生活 ✦</p>
+        <div class="hobbies">
+          <div class="hobby"><i class="fa-solid fa-code"></i><div><h4>写小工具</h4><p>把重复的事自动化，开源出来大家一起用。</p></div></div>
+          <div class="hobby"><i class="fa-solid fa-camera"></i><div><h4>随手拍</h4><p>出门带相机，记录光影和路过的猫。</p></div></div>
+          <div class="hobby"><i class="fa-solid fa-bicycle"></i><div><h4>骑行散步</h4><p>周末沿江骑一圈，放空大脑。</p></div></div>
+          <div class="hobby"><i class="fa-solid fa-book-open"></i><div><h4>读科幻</h4><p>悬疑和科幻换着看，攒了一书架。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer wrap">
+    <p>© <span id="year">2026</span> 余堂满 · 由 <a href="https://workbuddy.ai" target="_blank" rel="noopener">WorkBuddy</a> 构建</p>
+    <p style="margin-top:6px">本站访客量：<span id="busuanzi_value_site_pv">—</span> 次 · 访客数：<span id="busuanzi_value_site_uv">—</span> 人</p>
+  </footer>
+
+  <!-- 灯箱 -->
+  <div class="lightbox" id="lightbox"><span class="lightbox__close">&times;</span><img src="" alt="" /></div>
+
+  <!-- 轻量访客统计：不蒜子（免费、无后端）。如需关闭删除下面两行即可 -->
+  <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>

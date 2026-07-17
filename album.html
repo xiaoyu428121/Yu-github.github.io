@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>相册 · 余堂满</title>
+  <meta name="description" content="余堂满的相册——按场景分组的照片集，点击可放大查看。" />
+  <meta property="og:title" content="相册 · 余堂满" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐟</text></svg>" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <div class="nav__logo">余堂满<span>.</span></div>
+      <div class="nav__links">
+        <a href="index.html">首页</a>
+        <a href="album.html">相册</a>
+        <a href="guestbook.html">留言</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section wrap">
+    <h2 class="section__title reveal">相册</h2>
+    <p class="section__sub reveal">按场景分组浏览，点击任意照片可放大查看。</p>
+
+    <!-- 分组：旅行 -->
+    <div class="album-group reveal">
+      <h3><i class="fa-solid fa-mountain-sun"></i> 旅行</h3>
+      <div class="album-grid">
+        <figure class="album-card"><img src="assets/img/travel1.svg" alt="山间徒步" loading="lazy"><figcaption>山间徒步</figcaption></figure>
+        <figure class="album-card"><img src="assets/img/travel2.svg" alt="海边日落" loading="lazy"><figcaption>海边日落</figcaption></figure>
+        <figure class="album-card"><img src="assets/img/life2.svg" alt="城市夜景" loading="lazy"><figcaption>城市夜景</figcaption></figure>
+      </div>
+    </div>
+
+    <!-- 分组：代码日常 -->
+    <div class="album-group reveal">
+      <h3><i class="fa-solid fa-laptop-code"></i> 代码日常</h3>
+      <div class="album-grid">
+        <figure class="album-card"><img src="assets/img/code1.svg" alt="深夜 Coding" loading="lazy"><figcaption>深夜 Coding</figcaption></figure>
+        <figure class="album-card"><img src="assets/img/code2.svg" alt="开源折腾" loading="lazy"><figcaption>开源折腾</figcaption></figure>
+        <figure class="album-card"><img src="assets/img/travel1.svg" alt="调试现场" loading="lazy"><figcaption>调试现场</figcaption></figure>
+      </div>
+    </div>
+
+    <!-- 分组：生活碎片 -->
+    <div class="album-group reveal">
+      <h3><i class="fa-solid fa-heart"></i> 生活碎片</h3>
+      <div class="album-grid">
+        <figure class="album-card"><img src="assets/img/life1.svg" alt="周末骑行" loading="lazy"><figcaption>周末骑行</figcaption></figure>
+        <figure class="album-card"><img src="assets/img/life2.svg" alt="路边咖啡" loading="lazy"><figcaption>路边咖啡</figcaption></figure>
+        <figure class="album-card"><img src="assets/img/travel2.svg" alt="随手一拍" loading="lazy"><figcaption>随手一拍</figcaption></figure>
+      </div>
+    </div>
+
+    <p class="section__sub reveal" style="margin-top:18px">提示：把 <code>assets/img/</code> 下的示例 SVG 换成你的真实照片（jpg/png/webp 均可），文件名对应改一下即可。</p>
+  </section>
+
+  <footer class="footer wrap">
+    <p>© <span id="year">2026</span> 余堂满 · 由 <a href="https://workbuddy.ai" target="_blank" rel="noopener">WorkBuddy</a> 构建</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox"><span class="lightbox__close">&times;</span><img src="" alt="" /></div>
+  <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>

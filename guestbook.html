@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>留言 · 余堂满</title>
+  <meta name="description" content="在余堂满的个人主页留言，留下你的足迹。" />
+  <meta property="og:title" content="留言 · 余堂满" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐟</text></svg>" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <div class="nav__logo">余堂满<span>.</span></div>
+      <div class="nav__links">
+        <a href="index.html">首页</a>
+        <a href="album.html">相册</a>
+        <a href="guestbook.html">留言</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section wrap guestbook">
+    <h2 class="section__title reveal">留言板</h2>
+    <p class="section__sub reveal">留下你的足迹吧～ 评论由 GitHub 账号登录，公开可见。</p>
+
+    <div class="card reveal">
+      <div class="guestbook__note">
+        评论系统：<strong>Utterances</strong>（开源、无后端，基于 GitHub Issues）。
+        使用前需在仓库 <code>xiaoyu428121/xiaoyu428121.github.io</code> 安装 Utterances 应用并设为公开仓库，否则下方会提示未配置。
+      </div>
+      <!-- Utterances：主题随系统深浅色自动切换 -->
+      <div class="utterances">
+        <script src="https://utteranc.es/client.js"
+                repo="xiaoyu428121/xiaoyu428121.github.io"
+                issue-term="pathname"
+                theme="preferred-color-scheme"
+                label="comment"
+                crossorigin="anonymous"
+                async>
+        </script>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer wrap">
+    <p>© <span id="year">2026</span> 余堂满 · 由 <a href="https://workbuddy.ai" target="_blank" rel="noopener">WorkBuddy</a> 构建</p>
+  </footer>
+
+  <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
